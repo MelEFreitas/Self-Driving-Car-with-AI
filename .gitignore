@@ -1,0 +1,15 @@
+# Ambientes virtuais
+.venv/
+venv/
+
+# Arquivos compilados do Python
+__pycache__/
+*.pyc
+
+# Configurações locais
+.env
+*.log
+
+# Pastas de IDEs
+.vscode/
+.idea/
