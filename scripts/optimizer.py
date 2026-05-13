@@ -90,7 +90,7 @@ def optimizer(v0, uu):
     gekko.Obj(100000 * (long - 2*np.pi)**2 * final)
 
     # suavizar controle
-    gekko.Obj(1e-2 * u**2)
+    #gekko.Obj(1e-2 * u**2)
 
     # =========================
     # Solver
